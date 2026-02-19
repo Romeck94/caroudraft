@@ -1,8 +1,10 @@
 :root {
     --bg-color: #0a0a0a;
     --text-color: #ededed;
-    --accent-color: #00f2ea; /* TikTok-ish cyan */
-    --secondary-accent: #ff0050; /* TikTok-ish red */
+    --accent-color: #00f2ea;
+    /* TikTok-ish cyan */
+    --secondary-accent: #ff0050;
+    /* TikTok-ish red */
     --card-bg: #1a1a1a;
     --border-color: #333;
     --font-main: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -47,11 +49,17 @@ header {
     gap: 10px;
 }
 
-.logo-icon {
-    width: 40px;
-    height: 40px;
-    background: linear-gradient(45deg, var(--accent-color), var(--secondary-accent));
-    border-radius: 8px;
+.logo-img {
+    width: 60px;
+    height: 60px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.logo-img.small {
+    width: 30px;
+    height: 30px;
+    border-radius: 6px;
 }
 
 .hero {
@@ -150,7 +158,8 @@ footer {
     color: var(--accent-color);
 }
 
-.legal-content p, .legal-content ul {
+.legal-content p,
+.legal-content ul {
     margin-bottom: 1rem;
     color: #ccc;
 }
